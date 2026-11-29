@@ -32,7 +32,7 @@
 
 ## Где скачать
 
-- **iPhone** — [GuardAurora в App Store](https://apps.apple.com/kz/app/guardaurora/id6828550040) (iOS 15.1+, бесплатно, 13+).
+- **iPhone** — [GuardAurora в App Store](https://apps.apple.com/kz/app/guardaurora/id6828550040) (iOS 15.1+, бесплатно, 9+).
 - **Браузер** — [guard-aurora.vercel.app](https://guard-aurora.vercel.app/): предпросмотр без установки. Датчики и разрешения в браузере работают не так, как на телефоне.
 - **Android** — сборка готовится, в Google Play приложения пока нет.
 
